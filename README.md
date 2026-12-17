@@ -6,6 +6,7 @@ I build web and mobile products end to end: **Next.js / React**, **Flutter**, an
 I graduated in Software Engineering (Doğuş University, 2025) and have shipped **7 live projects** on the web, the App Store and Google Play.
 
 🌐 Portfolio: [erencetin.dev](https://erencetin.dev)
+💼 LinkedIn: [Eren Çetin](https://www.linkedin.com/in/eren-çetin-744040264/)  
 📧 cetinerenn11@gmail.com
 
 ## Live projects
